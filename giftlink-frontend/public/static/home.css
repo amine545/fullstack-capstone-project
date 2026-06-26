@@ -1,6 +1,6 @@
 /* Task 1: Style the body */
 body {
-    background: url('/static/background-gifts.jpg') center/cover no-repeat fixed;
+    background: url('background-gifts.jpg') center/cover no-repeat fixed;
     color: #ffffff;
     font-family: 'Montserrat', sans-serif;
     min-height: 100vh;
