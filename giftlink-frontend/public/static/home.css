@@ -1,19 +1,56 @@
 /* Task 1: Style the body */
 body {
-    /* insert code here */
+    background: url('/static/background-gifts.jpg') center/cover no-repeat fixed;
+    color: #ffffff;
+    font-family: 'Montserrat', sans-serif;
+    min-height: 100vh;
+    overflow: hidden;
+    position: relative;
 }
 
 /* Task 2: Create a pseudo-element for the background and blur */
 body::before {
-    /* insert code here */
+    background: rgba(0, 0, 0, 0.45);
+    bottom: 0;
+    content: '';
+    left: 0;
+    position: fixed;
+    right: 0;
+    top: 0;
+    z-index: -1;
 }
 
 /* Task 3: Style the content area */
 .content {
-    /* insert code here */
+    margin: 18vh auto 0;
+    max-width: 760px;
+    padding: 2rem;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
 }
 
 /* Task 4: Add styles for headings, paragraphs, and buttons */
 h1, h2, .lead, .btn-primary {
-    /* insert code here */
+    letter-spacing: 0;
+}
+
+h1 {
+    font-size: 4rem;
+    font-weight: 700;
+}
+
+h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.lead {
+    font-size: 1.25rem;
+    margin-bottom: 2rem;
+}
+
+.btn-primary {
+    background-color: #0056b3;
+    border-color: #0056b3;
+    font-weight: 700;
+    padding: 0.75rem 2rem;
 }

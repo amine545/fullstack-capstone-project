@@ -3,7 +3,7 @@ const MongoClient = require('mongodb').MongoClient;
 const fs = require('fs');
 
 // MongoDB connection URL with authentication options
-let url = `${process.env.MONGO_URL}`;
+const url = process.env.MONGO_URL || 'mongodb://localhost:27017';
 let filename = `${__dirname}/gifts.json`;
 const dbName = 'giftdb';
 const collectionName = 'gifts';
@@ -43,7 +43,9 @@ async function loadData() {
     }
 }
 
-loadData();
+if (require.main === module) {
+    loadData();
+}
 
 module.exports = {
     loadData,

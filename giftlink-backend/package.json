@@ -6,7 +6,8 @@
   "scripts": {
     "test": "mocha",
     "start": "node app.js",
-    "dev": "nodemon app.js"
+    "dev": "nodemon app.js",
+    "import-data": "node util/import-mongo/index.js"
   },
   "keywords": [],
   "author": "",
